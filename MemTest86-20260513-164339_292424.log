@@ -1,0 +1,479 @@
+2026-05-13 16:43:39 - Successfully opened EFI\BOOT directory of data partition
+2026-05-13 16:43:39 - Found 17 handles that supported Block I/O protocol
+2026-05-13 16:43:39 - HD node found: MBR type(2), Signature type(2), Signature(50415353-CE04-4F8F-AC32-6F3693F43704), Part #(1), Start LBA(2048), Num Sectors(524288)
+2026-05-13 16:43:39 - HD node found: MBR type(2), Signature type(2), Signature(50415353-6343-46C0-B68C-69EE6326F32B), Part #(2), Start LBA(526336), Num Sectors(522240)
+2026-05-13 16:43:39 - HD node found: MBR type(2), Signature type(2), Signature(50415353-2A40-4503-B2F7-474E00EBFBAA), Part #(3), Start LBA(1048576), Num Sectors(1048543)
+2026-05-13 16:43:39 - Found DMA Test Partition
+2026-05-13 16:43:39 - Successfully obtained Block I/O protocol
+2026-05-13 16:43:39 - Successfully obtained Partition Info protocol
+2026-05-13 16:43:39 - Revision:  0x1000
+2026-05-13 16:43:39 - Type:      0x2
+2026-05-13 16:43:39 - System:    0x0
+2026-05-13 16:43:39 - GPT - PartitionTypeGUID:    EBD0A0A2-B9E5-4433-87C0-68B6B72699C7
+2026-05-13 16:43:39 - GPT - UniquePartitionGUID:  50415353-2A40-4503-B2F7-474E00EBFBAA
+2026-05-13 16:43:39 - GPT - StartingLBA:          0x100000
+2026-05-13 16:43:39 - GPT - EndingLBA:            0x1FFFDE
+2026-05-13 16:43:39 - GPT - Attributes:           0x0
+2026-05-13 16:43:39 - GPT - PartitionName:        DMA Test Partition
+2026-05-13 16:43:39 - Media ID:      0x00000000
+2026-05-13 16:43:39 - Removable:     yes
+2026-05-13 16:43:39 - Media Present: yes
+2026-05-13 16:43:39 - Logical Part:  yes
+2026-05-13 16:43:39 - Read-only:     no
+2026-05-13 16:43:39 - Write cache:   no
+2026-05-13 16:43:39 - Block size:    512
+2026-05-13 16:43:39 - Align:         0
+2026-05-13 16:43:39 - Last block:    0xFFFDE
+2026-05-13 16:43:39 - Lowest LBA:            0x0
+2026-05-13 16:43:39 - Log blks per phys blk: 0
+2026-05-13 16:43:39 - Optimal transfer len:  0
+2026-05-13 16:43:39 - Found 8 file systems
+2026-05-13 16:43:40 - [FS0]
+2026-05-13 16:43:40 - PciRoot(0x0)/Pci(0x2,0x1)/Pci(0x0,0x0)/Pci(0xC,0x0)/Pci(0x0,0x0)/USB(0xC,0x0)/USB(0x1,0x0)/HD(1,GPT,50415353-CE04-4F8F-AC32-6F3693F43704,0x800,0x80000)
+2026-05-13 16:43:40 - File system info buffer size: 38
+2026-05-13 16:43:40 - Label: "", Mode: RW, Free space: 246 MB / 255 MB (96%)
+2026-05-13 16:43:40 - [FS1]
+2026-05-13 16:43:40 - PciRoot(0x0)/Pci(0x2,0x1)/Pci(0x0,0x0)/Pci(0xC,0x0)/Pci(0x0,0x0)/USB(0xC,0x0)/USB(0x1,0x0)/HD(2,GPT,50415353-6343-46C0-B68C-69EE6326F32B,0x80800,0x7F800)
+2026-05-13 16:43:40 - File system info buffer size: 38
+2026-05-13 16:43:40 - Label: "", Mode: RW, Free space: 246 MB / 254 MB (96%)
+2026-05-13 16:43:40 - [FS2]
+2026-05-13 16:43:40 - PciRoot(0x0)/Pci(0x2,0x1)/Pci(0x0,0x0)/Pci(0xC,0x0)/Pci(0x0,0x0)/USB(0x1,0x0)/HD(1,GPT,6DA8F013-02E3-4EC2-9835-A793CAF50089,0x1000,0x200000)
+2026-05-13 16:43:40 - File system info buffer size: 38
+2026-05-13 16:43:40 - Label: "", Mode: RW, Free space: 929 MB / 1021 MB (90%)
+2026-05-13 16:43:40 - [FS3]
+2026-05-13 16:43:40 - PciRoot(0x0)/Pci(0x1,0x2)/Pci(0x0,0x0)/NVMe(0x1,C2-02-C0-7A-AF-A7-79-64)/HD(1,GPT,4978B4DE-9343-4439-9E2C-0175796A7893,0x800,0x64000)
+2026-05-13 16:43:40 - File system info buffer size: 38
+2026-05-13 16:43:40 - Label: "", Mode: RW, Free space: 162 MB / 196 MB (82%)
+2026-05-13 16:43:40 - [FS4]
+2026-05-13 16:43:40 - PciRoot(0x0)/Pci(0x1,0x2)/Pci(0x0,0x0)/NVMe(0x1,C2-02-C0-7A-AF-A7-79-64)/HD(3,GPT,AAC8BF00-B28D-439B-8F3E-0F7F92A6C1A1,0x6C800,0x3A1A2800)
+2026-05-13 16:43:40 - File system info buffer size: 38
+2026-05-13 16:43:40 - Label: "", Mode: RO, Free space: 0 MB / 475972 MB (0%)
+2026-05-13 16:43:40 - [FS5]
+2026-05-13 16:43:40 - PciRoot(0x0)/Pci(0x1,0x2)/Pci(0x0,0x0)/NVMe(0x1,C2-02-C0-7A-AF-A7-79-64)/HD(4,GPT,4A52F3B4-D21B-4B46-B876-1A8EDAC3A077,0x3A20F000,0x176800)
+2026-05-13 16:43:40 - File system info buffer size: 38
+2026-05-13 16:43:40 - Label: "", Mode: RO, Free space: 0 MB / 748 MB (0%)
+2026-05-13 16:43:40 - [FS6]
+2026-05-13 16:43:40 - PciRoot(0x0)/Pci(0x2,0x1)/Pci(0x0,0x0)/Pci(0xD,0x0)/Pci(0x0,0x0)/Sata(0x3,0xFFFF,0x0)/HD(1,GPT,7AEA8634-90F8-46CC-A36A-954A42DE53DC,0x17AD000,0x72DD2000)
+2026-05-13 16:43:40 - File system info buffer size: 42
+2026-05-13 16:43:40 - Label: "WD", Mode: RO, Free space: 0 MB / 940963 MB (0%)
+2026-05-13 16:43:40 - [FS7]
+2026-05-13 16:43:40 - PciRoot(0x0)/Pci(0x2,0x1)/Pci(0x0,0x0)/Pci(0xD,0x0)/Pci(0x0,0x0)/Sata(0x3,0xFFFF,0x0)/HD(2,GPT,FE692BAC-F996-4EDF-80B2-C3CE339837E3,0x7457F000,0x187800)
+2026-05-13 16:43:40 - File system info buffer size: 38
+2026-05-13 16:43:40 - Label: "", Mode: RW, Free space: 108 MB / 781 MB (13%)
+2026-05-13 16:43:40 - Disabling watchdog timer (Result: Success)
+2026-05-13 16:43:40 - Could not find Simple Network protocol from image device handle
+2026-05-13 16:43:40 - Could not get list of handles that support Simple Network protocol: Not Found
+2026-05-13 16:43:40 - Found 0 handles that supported Simple Network
+2026-05-13 16:43:40 - =============================================
+2026-05-13 16:43:40 - MemTest86 V11.7 Free Build: 1000 (64-bit)
+2026-05-13 16:43:40 - =============================================
+2026-05-13 16:43:40 - SMBIOS BIOS INFO Vendor: "American Megatrends International, LLC.", Version: "F7", Release Date: "02/05/2026"
+2026-05-13 16:43:40 - SMBIOS SYSTEM INFO Manufacturer: "Gigabyte Technology Co., Ltd.", Product: "B650M GAMING WIFI6E", Version: "Default string", S/N: "Default string", SKU: "", Family: ""
+2026-05-13 16:43:40 - SMBIOS: Found SMBIOS BaseboardInformation (pbLinAddr=0x8DB320D4, FormattedLen=15, iTotalLen=126)
+2026-05-13 16:43:40 - SMBIOS BASEBOARD INFO Manufacturer: "Gigabyte Technology Co., Ltd.", Product: "B650M GAMING WIFI6E", Version: "Default string", S/N: "Default string", AssetTag: "Default string", LocationInChassis: "Default string"
+2026-05-13 16:43:40 - EFI Specifications: 2.110
+2026-05-13 16:43:40 - Found blacklist file
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-F42C88C8" (BIOS: "", FLAGS: 1) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-F42386C8" (BIOS: "", FLAGS: 1) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-F4238CC8" (BIOS: "", FLAGS: 8) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-F4208DC8" (BIOS: "", FLAGS: 8) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-27ADBB7B4CEE8E61" (BIOS: "", FLAGS: 20) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-7BA5B2DFE22DDD8C" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-7BA5B2D9E42DDD94" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-AF89B6D9451A490B" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-CFF7D910A743CAAF" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-AA95B1DDAB278B95" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Mac-27AD2F918AE68F61" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "80AF" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z97MX-Gaming 5" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z170MX-Gaming 5" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z170X-Gaming 3" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z170X-Gaming 7" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z170X-Gaming GT" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z170X-UD3-CF" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z170-HD3P" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "990FXA-UD3" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "990FX Extreme3" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "970A-DS3P" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X99-Ultra Gaming-CF" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "M5A97 R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "M5A97 EVO R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "M5A99FX PRO R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "M5A99X EVO R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X99-A" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X99-A/USB 3.1" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X99-A II" (BIOS: "1701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X99-A" (BIOS: "1701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Sabertooth X99" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "SABERTOOTH 990FX R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "SABERTOOTH 990FX R3.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "SABERTOOTH 990FX/GEN3 R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "STRIX X99 GAMING" (BIOS: "1701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X99-DELUXE" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X99-DELUXE II" (BIOS: "1701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "RAMPAGE V EXTREME" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "RAMPAGE V EDITION 10" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "MAXIMUS VIII RANGER" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "P9X79 WS" (BIOS: "", FLAGS: 40) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "P9X79-E WS" (BIOS: "", FLAGS: 40) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z9PE-D8 WS" (BIOS: "", FLAGS: 40) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Z10PE-D8 WS" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X9DRW" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X9DRW-3LN4F+/X9DRW-3TF+" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X9DR3-F" (BIOS: "", FLAGS: 40) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X9SRL-F" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X9DRD-iF" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X9SRA/X9SRA-3" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X9DRL-7F" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "151-BE-E097" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "131-HE-E095" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "131-HE-E095-KR" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "151-HE-E999-KR" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "PRIME B350-PLUS" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "PRIME X370-PRO" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "CROSSHAIR VI HERO" (BIOS: "1602", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "CROSSHAIR V FORMULA-Z" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "ROG STRIX X370-F GAMING" (BIOS: "4012", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "OEMSH Product" (BIOS: "", FLAGS: 8) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "OEMAL Product" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "OEMCT Product" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "OEMWY Product" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "LNVNB161216" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "GA-990FX-GAMING" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X399 SLI PLUS (MS-7B09)" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "X570 I AORUS PRO WIFI" (BIOS: "F32", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "MS-17EK" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "0F685W" (BIOS: "", FLAGS: 80) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "00V5FJ" (BIOS: "", FLAGS: 100) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "ProLiant DL325 Gen10" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "ProLiant DL385 Gen10" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "ProLiant DL385 Gen10 Plus" (BIOS: "", FLAGS: 4) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "06CDVY" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Surface Book" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Surface Book 2" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Surface Pro" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Surface Pro 7" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Surface Pro" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Surface Laptop 4" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Surface Laptop" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "MACH-WX9-PCB" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "MACH-WX9" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "8873" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "0P4NHH" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "XPS 17 9710" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "XPS 15 9510" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "01V4T3" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "0VX936" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "H12DST-B" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "H12DSi-NT6" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "C3758D4I-4L" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "S5507QAD" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "WRX80D8-2T" (BIOS: "", FLAGS: 2) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] Adding "Coral_RTH" (BIOS: "", FLAGS: 10) to blacklist
+2026-05-13 16:43:40 - [BLACKLIST] 97 boards added to blacklist
+2026-05-13 16:43:40 - Console Control protocol workaround enabled
+2026-05-13 16:43:40 - Number of console modes: 6
+2026-05-13 16:43:40 - Mode 0: 80 x 25
+2026-05-13 16:43:40 - Mode 1: 80 x 50
+2026-05-13 16:43:40 - Mode 2: 100 x 31
+2026-05-13 16:43:40 - Mode 3: 127 x 33
+2026-05-13 16:43:40 - Mode 4: 127 x 33
+2026-05-13 16:43:41 - Mode 5: 120 x 50
+2026-05-13 16:43:41 - Console attribute: 15
+2026-05-13 16:43:41 - Initializing localization strings
+2026-05-13 16:43:41 - Language en-US is supported
+2026-05-13 16:43:41 - Language fr-FR is supported
+2026-05-13 16:43:41 - Language it-IT is supported
+2026-05-13 16:43:41 - Language es-AR is supported
+2026-05-13 16:43:41 - Language pt-BR is supported
+2026-05-13 16:43:41 - Language ca-ES is supported
+2026-05-13 16:43:41 - Language de-DE is supported
+2026-05-13 16:43:41 - Language cs-CZ is supported
+2026-05-13 16:43:41 - Language pl-PL is supported
+2026-05-13 16:43:41 - Language ru-RU is supported
+2026-05-13 16:43:41 - GetGlyph failed for character 0x3041 (Warning Unknown Glyph)
+2026-05-13 16:43:41 - Language ja-JP is not supported
+2026-05-13 16:43:41 - GetGlyph failed for character 0x4E0F (Warning Unknown Glyph)
+2026-05-13 16:43:41 - Language zh-CN is not supported
+2026-05-13 16:43:41 - GetGlyph failed for character 0xF944 (Warning Unknown Glyph)
+2026-05-13 16:43:41 - Language zh-HK is not supported
+2026-05-13 16:43:41 - Font does not support all languages. Installing unicode font...
+2026-05-13 16:43:41 - InitFont - Font header version: 1.1
+2026-05-13 16:43:41 - InitFont - Number of narrow glyphs: 7110
+2026-05-13 16:43:41 - InitFont - Number of wide glyphs: 49976
+2026-05-13 16:43:41 - Language en-US is supported
+2026-05-13 16:43:41 - Language fr-FR is supported
+2026-05-13 16:43:41 - Language it-IT is supported
+2026-05-13 16:43:41 - Language es-AR is supported
+2026-05-13 16:43:41 - Language pt-BR is supported
+2026-05-13 16:43:41 - Language ca-ES is supported
+2026-05-13 16:43:41 - Language de-DE is supported
+2026-05-13 16:43:41 - Language cs-CZ is supported
+2026-05-13 16:43:41 - Language pl-PL is supported
+2026-05-13 16:43:41 - Language ru-RU is supported
+2026-05-13 16:43:41 - Language ja-JP is supported
+2026-05-13 16:43:41 - Language zh-CN is supported
+2026-05-13 16:43:41 - Language zh-HK is supported
+2026-05-13 16:43:41 - iMS support is NOT available
+2026-05-13 16:43:41 - Initializing screen for graphics
+2026-05-13 16:43:41 - Number of graphics modes: 12
+2026-05-13 16:43:41 - Mode 0: 1920 x 1080
+2026-05-13 16:43:41 - Mode 1: 640 x 480
+2026-05-13 16:43:41 - Mode 2: 800 x 600
+2026-05-13 16:43:41 - Mode 3: 1024 x 768 [Current]
+2026-05-13 16:43:41 - Mode 4: 1280 x 720
+2026-05-13 16:43:41 - Mode 5: 1280 x 800
+2026-05-13 16:43:41 - Mode 6: 1280 x 1024
+2026-05-13 16:43:41 - Mode 7: 1366 x 768
+2026-05-13 16:43:41 - Mode 8: 1440 x 900
+2026-05-13 16:43:41 - Mode 9: 1400 x 1050
+2026-05-13 16:43:41 - Mode 10: 1680 x 1050
+2026-05-13 16:43:41 - Mode 11: 1920 x 1080
+2026-05-13 16:43:41 - Getting CPUID
+2026-05-13 16:43:41 - Getting cache size
+2026-05-13 16:43:41 - get_cache_size - Vendor ID: AuthenticAMD Brand ID: AMD Ryzen 5 7600X 6-Core Processor             
+2026-05-13 16:43:41 - CPU CorePPack: 12 (0x0000400B)
+2026-05-13 16:43:41 - L1 instruction cache size: 12 x 32KB
+2026-05-13 16:43:41 - L1 data cache size: 12 x 32KB
+2026-05-13 16:43:41 - L2 cache size: 12 x 1024KB
+2026-05-13 16:43:41 - L3 cache size: 1 x 32768KB
+2026-05-13 16:43:41 - Measuring CPU/cache/mem speed
+2026-05-13 16:43:41 - cpuspeed - freq = 100000000
+2026-05-13 16:43:41 - cpuspeed - counter = 0
+2026-05-13 16:43:41 - cpuspeed - tsc = 78758264485
+2026-05-13 16:43:41 - hpet_init - Found RSDP. Version: 2 
+2026-05-13 16:43:41 - hpet_init - Found XSDT. Entry Count: 30
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: FACP  Version: 6
+2026-05-13 16:43:41 - hpet_init - PM_TMR_BLK: 0x808
+2026-05-13 16:43:41 - hpet_init - PM Timer value (1): -1912166339
+2026-05-13 16:43:41 - hpet_init - PM Timer value (2): -1912144239
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: _SDM  Version: 3
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: HWIN  Version: 0
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: SSDT  Version: 2
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: SSDT  Version: 2
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: SSDT  Version: 2
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: FIDT  Version: 1
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: MCFG  Version: 1
+2026-05-13 16:43:41 - hpet_init - Found ACPI table: HPET  Version: 1
+2026-05-13 16:43:41 - hpet_init - HPET base address: 0xFED00000
+2026-05-13 16:43:41 - hpet_init - HPET gen cap: 0x429B17E10228201 (Period: 69841278fs)
+2026-05-13 16:43:41 - hpet_init - HPET gen cfg: 0x3
+2026-05-13 16:43:41 - hpet_init - main counter value (1): 27266089
+2026-05-13 16:43:41 - hpet_init - main counter value (2): 27354302
+2026-05-13 16:43:41 - cpuspeed_hpet - HPET counter start: 27449315, HPET counter end: 28165224
+2026-05-13 16:43:41 - cpuspeed_hpet - start TSC: 79337817208, end TSC: 79572384197 (difference: 234566989)
+2026-05-13 16:43:41 - cpu_cache_speed - (Attempt 1) clock cycle (ms): 4691339
+2026-05-13 16:43:41 - cpuspeed_hpet - HPET counter start: 28513481, HPET counter end: 29229390
+2026-05-13 16:43:41 - cpuspeed_hpet - start TSC: 79686478812, end TSC: 79921044908 (difference: 234566096)
+2026-05-13 16:43:41 - cpu_cache_speed - (Attempt 2) clock cycle (ms): 4691321
+2026-05-13 16:43:41 - cpuspeed_hpet - HPET counter start: 29580673, HPET counter end: 30296582
+2026-05-13 16:43:41 - cpuspeed_hpet - start TSC: 80036129437, end TSC: 80270698400 (difference: 234568963)
+2026-05-13 16:43:41 - cpu_cache_speed - (Attempt 3) clock cycle (ms): 4691379
+2026-05-13 16:43:41 - cpu_cache_speed - Using average of last 3 samples (4691379, 4691321, 4691339)
+2026-05-13 16:43:41 - cpu_cache_speed - CPU speed: 4691.3MHz
+2026-05-13 16:43:41 - cpu_cache_speed - measuring L1 cache speed at 0x82424000 (size: 32 KB, iter: 312500)
+2026-05-13 16:43:41 - memspeed - elapsed time = 32 ms
+2026-05-13 16:43:41 - cpu_cache_speed - L1 cache speed: 311007 MB/s
+2026-05-13 16:43:41 - cpu_cache_speed - measuring L2 cache speed at 0x8209D000 (size: 1024 KB, iter: 9765)
+2026-05-13 16:43:42 - memspeed - elapsed time = 83 ms
+2026-05-13 16:43:42 - cpu_cache_speed - L2 cache speed: 120197 MB/s
+2026-05-13 16:43:42 - cpu_cache_speed - measuring L3 cache speed at 0x78492000 (size: 32768 KB, iter: 305)
+2026-05-13 16:43:42 - memspeed - elapsed time = 175 ms
+2026-05-13 16:43:42 - cpu_cache_speed - L3 cache speed: 56913 MB/s
+2026-05-13 16:43:42 - get_mem_speed - measuring mem speed at 0x69C12000 (size: 270848 KB, iter: 18)
+2026-05-13 16:43:42 - memspeed - elapsed time = 305 ms
+2026-05-13 16:43:42 - get_mem_speed - mem speed: 31065 MB/s
+2026-05-13 16:43:42 - memory latency - allocate memory
+2026-05-13 16:43:42 - memory latency - randomize range
+2026-05-13 16:43:42 - memory latency - build linked list
+2026-05-13 16:43:42 - memory latency - start test
+2026-05-13 16:43:43 - memory latency - test completed (loops=4, rpl=2097152)
+2026-05-13 16:43:43 - cpu_cache_speed - Memory latency: 75.697 ns
+2026-05-13 16:43:43 - Retrieving CPU MSR data
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - CPU AMD Ryzen 5 7600X 6-Core Processor             :
+  Family:   0x19
+  Model:    0x61
+  Stepping: 0x2
+2026-05-13 16:43:43 - IsAMDTurboCoreSupported - CPUID[0x80000007][EDX] = 00006799
+2026-05-13 16:43:43 - HWCR register found. CPB enable/disable functionality supported
+2026-05-13 16:43:43 - CPB is: enabled
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[0xC0010292] = 0000000104003789
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR Max Pstates/#boosted states: 8, -1
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[C0010064] = 800000004BF248BC
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 8, CPUFid_P = 188
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - Multiplier_P[0] = 47000
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[C0010065] = 80000000479E4878
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 8, CPUFid_P = 120
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - Multiplier_P[1] = 30000
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[C0010066] = 0000000000000000
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 0, CPUFid_P = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - Multiplier_P[2] = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[C0010067] = 0000000000000000
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 0, CPUFid_P = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - Multiplier_P[3] = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[C0010068] = 0000000000000000
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 0, CPUFid_P = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - Multiplier_P[4] = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[C0010069] = 0000000000000000
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 0, CPUFid_P = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - Multiplier_P[5] = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[C001006A] = 0000000000000000
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 0, CPUFid_P = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - Multiplier_P[6] = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - MSR[C001006B] = 0000000000000000
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 0, CPUFid_P = 0
+2026-05-13 16:43:43 - GetAMDFamilyMSRInfo - Multiplier_P[7] = 0
+2026-05-13 16:43:43 - EnableAMDCPB - MSR[0xC0010015] = 0000000189006011
+2026-05-13 16:43:43 - EnableAMDCPB - New MSR[0xC0010015] = 0000000189006011
+2026-05-13 16:43:43 - AMD MSR enable CPD: MSR[00000000C0010062] = 0x0000000000000000
+2026-05-13 16:43:43 - AMD Set PStateCtl: 0x0000000000000000
+2026-05-13 16:43:43 - Get_MPERF_APERF - CPUID[0x6][ECX] = 00000001
+2026-05-13 16:43:43 - Get_MPERF_APERF - high perf counter freq = 4691346000
+2026-05-13 16:43:43 - MSR 0xC0010293: 00000000003248DA
+2026-05-13 16:43:43 - GetAMDMult - CPUDid_P = 8, CPUFid_P = 218
+2026-05-13 16:43:43 - MSR 0xC0010063: 0000000000000000
+2026-05-13 16:43:43 - MSR 0xC0010062: 0000000000000000
+2026-05-13 16:43:43 - MSR 0xC0010061: 0000000000000010 (CurPState=0, MaxPState=1)
+2026-05-13 16:43:43 - Get_MPERF_APERF - time in ns = 268414
+2026-05-13 16:43:43 - Get_MPERF_APERF - FreqMPERF in KHz = 4694501, FreqAPERF in KHz = 5440856
+2026-05-13 16:43:44 - MSR 0xC0010293: 00000000003308DA
+2026-05-13 16:43:44 - GetAMDMult - CPUDid_P = 8, CPUFid_P = 218
+2026-05-13 16:43:44 - MSR 0xC0010063: 0000000000000000
+2026-05-13 16:43:44 - MSR 0xC0010062: 0000000000000000
+2026-05-13 16:43:44 - MSR 0xC0010061: 0000000000000010 (CurPState=0, MaxPState=1)
+2026-05-13 16:43:44 - Get_MPERF_APERF - time in ns = 268444
+2026-05-13 16:43:44 - Get_MPERF_APERF - FreqMPERF in KHz = 4693101, FreqAPERF in KHz = 5438810
+2026-05-13 16:43:45 - MSR 0xC0010293: 00000000003308DA
+2026-05-13 16:43:45 - GetAMDMult - CPUDid_P = 8, CPUFid_P = 218
+2026-05-13 16:43:45 - MSR 0xC0010063: 0000000000000000
+2026-05-13 16:43:45 - MSR 0xC0010062: 0000000000000000
+2026-05-13 16:43:45 - MSR 0xC0010061: 0000000000000010 (CurPState=0, MaxPState=1)
+2026-05-13 16:43:45 - Get_MPERF_APERF - time in ns = 268324
+2026-05-13 16:43:45 - Get_MPERF_APERF - FreqMPERF in KHz = 4693098, FreqAPERF in KHz = 5440646
+2026-05-13 16:43:45 - GetAMDFamilyMSRInfo - APERF = 5440856, MPERF = 4694501, Mult = 54500
+2026-05-13 16:43:45 - GetAMDFamilyMSRInfo - BaseClock = 9983
+2026-05-13 16:43:45 - GetAMDFamilyMSRInfo - Turbo Core supported
+2026-05-13 16:43:45 - DisableAMDCPB - MSR[0xC0010015] = 0000000189006011
+2026-05-13 16:43:45 - DisableAMDCPB - New MSR[0xC0010015] = 000000018B006011
+2026-05-13 16:43:45 - AMD MSR disable CPD: MSR[00000000C0010062] = 0x0000000000000000
+2026-05-13 16:43:45 - AMD Set PStateCtl: 0x0000000000000000
+2026-05-13 16:43:45 - Get_MPERF_APERF - CPUID[0x6][ECX] = 00000001
+2026-05-13 16:43:45 - Get_MPERF_APERF - high perf counter freq = 4691346000
+2026-05-13 16:43:45 - MSR 0xC0010293: 00000000006608BC
+2026-05-13 16:43:45 - GetAMDMult - CPUDid_P = 8, CPUFid_P = 188
+2026-05-13 16:43:45 - MSR 0xC0010063: 0000000000000001
+2026-05-13 16:43:45 - MSR 0xC0010062: 0000000000000000
+2026-05-13 16:43:45 - MSR 0xC0010061: 0000000000000010 (CurPState=0, MaxPState=1)
+2026-05-13 16:43:45 - Get_MPERF_APERF - time in ns = 311273
+2026-05-13 16:43:45 - Get_MPERF_APERF - FreqMPERF in KHz = 4693160, FreqAPERF in KHz = 4692019
+2026-05-13 16:43:45 - MSR 0xC0010293: 00000000006608BC
+2026-05-13 16:43:46 - GetAMDMult - CPUDid_P = 8, CPUFid_P = 188
+2026-05-13 16:43:46 - MSR 0xC0010063: 0000000000000001
+2026-05-13 16:43:46 - MSR 0xC0010062: 0000000000000000
+2026-05-13 16:43:46 - MSR 0xC0010061: 0000000000000010 (CurPState=0, MaxPState=1)
+2026-05-13 16:43:46 - Get_MPERF_APERF - time in ns = 319818
+2026-05-13 16:43:46 - Get_MPERF_APERF - FreqMPERF in KHz = 4693122, FreqAPERF in KHz = 4692018
+2026-05-13 16:43:46 - MSR 0xC0010293: 00000000006608BC
+2026-05-13 16:43:46 - GetAMDMult - CPUDid_P = 8, CPUFid_P = 188
+2026-05-13 16:43:46 - MSR 0xC0010063: 0000000000000001
+2026-05-13 16:43:46 - MSR 0xC0010062: 0000000000000000
+2026-05-13 16:43:46 - MSR 0xC0010061: 0000000000000010 (CurPState=0, MaxPState=1)
+2026-05-13 16:43:46 - Get_MPERF_APERF - time in ns = 311092
+2026-05-13 16:43:46 - Get_MPERF_APERF - FreqMPERF in KHz = 4693171, FreqAPERF in KHz = 4692181
+2026-05-13 16:43:46 - GetAMDFamilyMSRInfo - (CPB disabled) APERF = 4692181, MPERF = 4693171, Mult = 47000
+2026-05-13 16:43:46 - GetAMDFamilyMSRInfo - (CPB disabled) BaseClock = 9983
+2026-05-13 16:43:46 - GetAMDFamilyMSRInfo - CPUSpeedTurboTheoreticalMax = 4692010
+2026-05-13 16:43:46 - GetAMDFamilyMSRInfo - (Before sanity check) Freq: 4692181KHz (Ratio: 47000, ExtClk: 9983Khz), Turbo: 5440856KHz (Ratio: 54500, ExtClk: 9983KHz) (Theoretical Max: 5440856Khz)
+2026-05-13 16:43:46 - GetAMDFamilyMSRInfo - Freq: 4692181, 47000, 9983, Turbo: 5440856, 54500, 9983 (5440856)
+2026-05-13 16:43:46 - Getting memory size
+2026-05-13 16:43:46 - Memory map buffer size: 16752
+2026-05-13 16:43:46 - Memory map:
+ Size: 15888
+ Key: 54FE
+ DescSize: 48
+ DescVer: 1
+2026-05-13 16:43:46 - 0x000000000000 - 0x00000009EFFF (636KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00000009F000 - 0x00000009FFFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000000100000 - 0x0000099FEFFF (152MB) {Free Memory}
+2026-05-13 16:43:46 - 0x0000099FF000 - 0x000009FFFFFF (6MB) {Reserved Memory}
+2026-05-13 16:43:46 - 0x00000A000000 - 0x00000A1FFFFF (2MB) {Free Memory}
+2026-05-13 16:43:46 - 0x00000A200000 - 0x00000A20FFFF (64KB) {ACPI Non-volatile}
+2026-05-13 16:43:46 - 0x00000A210000 - 0x00000A28FFFF (512KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00000A290000 - 0x00000AFFFFFF (13MB) {Free Memory}
+2026-05-13 16:43:46 - 0x00000B000000 - 0x00000B020FFF (132KB) {Reserved Memory}
+2026-05-13 16:43:46 - 0x00000B021000 - 0x00007A491FFF (1780MB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007A492000 - 0x00007A518FFF (540KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007A519000 - 0x00007A524FFF (48KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007A525000 - 0x00007A527FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007A528000 - 0x00007A52AFFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007A52B000 - 0x00007A52DFFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007A52E000 - 0x00007A530FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007A531000 - 0x00007A533FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007A534000 - 0x00007A536FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007A537000 - 0x00007A539FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007A53A000 - 0x00007A652FFF (1124KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007A653000 - 0x00007A653FFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007A654000 - 0x00007A656FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007A657000 - 0x00007A891FFF (2MB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007A892000 - 0x00007C70FFFF (30MB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007C710000 - 0x00007C94FFFF (2MB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007C950000 - 0x00007CFE8FFF (6MB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007CFE9000 - 0x00007D174FFF (1584KB) {Loader Code}
+2026-05-13 16:43:46 - 0x00007D175000 - 0x00007D480FFF (3MB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007D481000 - 0x00007D483FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007D484000 - 0x00007D486FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007D487000 - 0x00007D489FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00007D48A000 - 0x00007D4B1FFF (160KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007D4B2000 - 0x00007D4E9FFF (224KB) {Boot Services Code}
+2026-05-13 16:43:46 - 0x00007D4EA000 - 0x00007D4F7FFF (56KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007D4F8000 - 0x00007D4FCFFF (20KB) {Boot Services Code}
+2026-05-13 16:43:46 - 0x00007D4FD000 - 0x00007D501FFF (20KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00007D502000 - 0x00007D50BFFF (40KB) {Boot Services Code}
+2026-05-13 16:43:46 - 0x00007D50C000 - 0x000081E67FFF (73MB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081E68000 - 0x000081E68FFF (4KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000081E69000 - 0x000081E6BFFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081E6C000 - 0x000081E6EFFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000081E6F000 - 0x000081E71FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081E72000 - 0x000081E74FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000081E75000 - 0x000081E77FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081E78000 - 0x000081F4CFFF (852KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000081F4D000 - 0x000081F4FFFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081F50000 - 0x000081F52FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000081F53000 - 0x000081F55FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081F56000 - 0x000081F58FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000081F59000 - 0x000081F5BFFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081F5C000 - 0x000081F5EFFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000081F5F000 - 0x000081F61FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081F62000 - 0x000081F64FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000081F65000 - 0x000081F67FFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000081F68000 - 0x000082012FFF (684KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000082013000 - 0x000082013FFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000082014000 - 0x00008219CFFF (1572KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00008219D000 - 0x00008219DFFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00008219E000 - 0x0000821BFFFF (136KB) {Free Memory}
+2026-05-13 16:43:46 - 0x0000821C0000 - 0x0000821C0FFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x0000821C1000 - 0x0000821C8FFF (32KB) {Free Memory}
+2026-05-13 16:43:46 - 0x0000821C9000 - 0x0000821CBFFF (12KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x0000821CC000 - 0x0000822C4FFF (996KB) {Free Memory}
+2026-05-13 16:43:46 - 0x0000822C5000 - 0x0000822C5FFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x0000822C6000 - 0x00008231CFFF (348KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00008231D000 - 0x000082328FFF (48KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000082329000 - 0x00008232AFFF (8KB) {Free Memory}
+2026-05-13 16:43:46 - 0x00008232B000 - 0x00008232BFFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x00008232C000 - 0x000082336FFF (44KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000082337000 - 0x000082345FFF (60KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000082346000 - 0x000082348FFF (12KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000082349000 - 0x000082350FFF (32KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000082351000 - 0x000082361FFF (68KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000082362000 - 0x000082362FFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000082363000 - 0x000082366FFF (16KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000082367000 - 0x000082367FFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000082368000 - 0x000082422FFF (748KB) {Free Memory}
+2026-05-13 16:43:46 - 0x000082423000 - 0x000083511FFF (16MB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000083512000 - 0x000083516FFF (20KB) {Boot Services Code}
+2026-05-13 16:43:46 - 0x000083517000 - 0x000083903FFF (3MB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000083904000 - 0x000083931FFF (184KB) {Boot Services Code}
+2026-05-13 16:43:46 - 0x000083932000 - 0x000083B41FFF (2MB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000083B42000 - 0x000083BD8FFF (604KB) {Boot Services Code}
+2026-05-13 16:43:46 - 0x000083BD9000 - 0x000083BD9FFF (4KB) {Boot Services Data}
+2026-05-13 16:43:46 - 0x000083BDA000 - 0x000083BEFFFF (88KB) {Boot Services Code}
